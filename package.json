@@ -1,11 +1,12 @@
 {
-  "name": "rival-blog-qa",
+  "name": "testing-ai-design-to-production-qa
+",
   "version": "1.0.0",
   "description": "Rival blog page recreation and frontend UI/UX QA checklist.",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
+    "dev": "vite --host dashboard.html",
     "build": "vite build",
-    "preview": "vite preview --host 127.0.0.1",
+    "preview": "vite preview --host dashboard.html",
     "qa": "npm run build && playwright test",
     "qa:design": "node src/run-design-qa.js",
     "qa:local": "node src/run-design-qa.js --target-url http://127.0.0.1:9001/",
